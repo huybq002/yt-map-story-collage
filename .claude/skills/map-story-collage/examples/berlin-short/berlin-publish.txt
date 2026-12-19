@@ -1,0 +1,50 @@
+=== LONG VIDEO ===
+TITLE (primary): Who Really Drew Africa's Borders? The Berlin Conference, Explained
+TITLE (alternatives):
+- The Berlin Conference Never Drew Africa's Borders. So Who Did?
+- 14 Countries, 103 Days, 0 African Leaders: What Berlin 1884 Really Decided
+DESCRIPTION:
+In 1884, fourteen countries met in Berlin to "settle" Africa. Not one African ruler was invited. But did they really carve up the continent in 103 days? The real story is more complicated.
+We follow the evidence from the 1870s to 1914: Leopold II's Congo scheme, the Berlin rules, the 1890 ultimatum, Fashoda, and the 107 borders that were actually negotiated, mostly after the conference, two countries at a time.
+CHAPTERS:
+0:00 The hook
+0:13 The 1870s: a continent controlled at the coast
+0:36 1876: a king, an explorer and a plan
+0:47 The race up the Congo
+1:01 A treaty that forced a conference
+1:14 Berlin, 1884
+1:29 Fourteen countries at the table
+1:36 103 days
+1:48 Free rivers, one king's colony
+2:11 The rule: hold it, or lose it
+2:25 Real borders: 107 bilateral deals
+2:47 1890: the ultimatum
+2:57 Fashoda, 1898
+3:09 Not random: lakes, rivers, watersheds
+3:20 1908: Belgium takes over the Congo
+3:31 1914: about 90% under European control
+3:41 The point
+SOURCES & RESEARCH: Scripted from a research dossier cross-checked across encyclopedic and academic sources (Berlin Conference and 1885 General Act, Congo Free State, 1890 ultimatum, a 2025 study of all 107 bilateral African borders). Corrections welcome in the comments.
+IMAGE / MUSIC / VOICE CREDITS: Archival images are public domain via Wikimedia Commons (list in the end card). Music is original. Narration is a synthetic voice (Kokoro, open source).
+Which border story should we map next? Tell us in the comments.
+TAGS: berlin conference, berlin conference 1884, scramble for africa, africa borders, who drew africa's borders, congo free state, leopold ii, colonial history, african history, history explained, map history, 1884
+HASHTAGS: #history #africa #berlinconference #maps
+
+=== SHORT ===
+TITLE: Berlin didn't draw Africa's borders. So who did?
+DESCRIPTION: Everyone says Europe carved up Africa in Berlin in 1884. Not quite. Full story with sources: <LONG VIDEO URL> #Shorts #history #africa
+TAGS / HASHTAGS: #Shorts #history #africa #berlinconference
+LINK TO LONG VIDEO: <paste URL after upload; also set as "Related video" in YouTube Studio>
+
+=== PINNED COMMENT (long video) ===
+Which border story should we map next: the Sykes-Picot line, the Radcliffe Line or the Durand Line? Sources are in the description.
+
+=== PINNED COMMENT (Short) ===
+The answer starts with a king who never visited his colony. Full story: <LONG VIDEO URL>
+
+=== CHECKLIST BEFORE PUBLISHING ===
+- [ ] chapter times checked against the final video
+- [ ] image licences/artists verified on the source pages (Makoko especially)
+- [ ] 63% / 62% statistics re-checked against the 2025 study
+- [ ] synthetic-voice / altered-content disclosure set in YouTube Studio if it applies
+- [ ] Short's "Related video" points to the long video
